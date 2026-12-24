@@ -18,7 +18,7 @@ Go to **[Releases](../../releases)** and download the file for your device:
 | Android | `AAo-<version>.apk` |
 | Windows | `AAo-Setup-<version>.exe` |
 
-> Latest: **AAo 1.1**. Installed apps show an update popup when a new version is published and update inside the app.
+> Latest: **AAo 1.2.0**. Installed apps show an update popup when a new version is published and update inside the app.
 
 ### Install on Android
 
